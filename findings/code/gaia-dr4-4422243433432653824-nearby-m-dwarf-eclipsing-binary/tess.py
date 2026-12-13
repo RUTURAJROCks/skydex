@@ -31,7 +31,11 @@ print(f"out-of-eclipse scatter per frame {s_out:.4f}; primary drop {d1:.4f} ({n1
 print(f"control: {len(ctrl)} random phases, drop mean {ctrl.mean():.4f}, sd {ctrl.std():.4f}, max {ctrl.max():.4f}; primary at {(d1-ctrl.mean())/ctrl.std():.1f} sd, secondary at {(d2-ctrl.mean())/ctrl.std():.1f} sd")
 print(f"secondary/primary depth ratio TESS {d2/d1:.2f} (ZTF r flux ratio 0.315/0.425 = 0.74)")
 # eclipse-by-eclipse: count predicted eclipses covered
-n0 = np.ceil((t.min() - T0) / P); n1_ = np.floor((t.max() - T0) / P); print("predicted primaries in sector:", int(n1_ - n0 + 1), "secondaries:", int(n1_ - n0 + 1))
+n0 = np.ceil((t.min() - T0) / P); n1_ = np.floor((t.max() - T0) / P); print("predicted in sector span: primaries", int(n1_ - n0 + 1), "secondaries", int(n1_ - n0 + 1))
+cyc = (t - T0) / P  # eclipses actually observed: data within +-15 min of the prediction (corrected 2026-12-13; the first version counted the span and ignored data gaps)
+for nm, off in (("primary", 0.0), ("secondary", 0.4985)):
+    k = np.round(cyc - off); near = np.abs((cyc - off - k) * P * 1440) < 15
+    print(f"{nm} eclipses with data:", len(set(k[near].astype(int))))
 # blind BLS on TESS alone
 fr = np.arange(1 / 5, 1 / 0.2, 2e-4); bls = BoxLeastSquares(t, f).power(1 / fr, 0.03)
 o = np.argsort(bls.power)[::-1]; seen = []
