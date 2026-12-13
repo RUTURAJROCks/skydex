@@ -1,7 +1,7 @@
 ---
 id: gaia-dr4-4422243433432653824-nearby-m-dwarf-eclipsing-binary
 name: "Gaia DR4 4422243433432653824: a nearby (74 pc) eclipsing pair of M dwarfs, P = 1.3844 d"
-short_description: "Two red dwarfs eclipsing each other every 1.38 days, 74 pc away; Gaia lists it as an eclipsing-type variable but gives no period"
+short_description: "Two red dwarfs eclipsing each other every 1.38 days, 74 pc away; Gaia flags it as eclipsing but gives no period"
 claim: "Candidate first period and eclipse characterisation of a nearby (74 pc) detached M-dwarf eclipsing binary, Gaia DR4 4422243433432653824 (TIC 461349064). From 7.3 years of ZTF photometry (heliocentric times): P = 1.3843979 ± 0.0000004 d, primary and secondary eclipses of 0.60 and 0.41 mag (ZTF r), secondary at phase 0.4985 ± 0.0003 (nearly circular orbit). The unequal depths and a 0.75 mag overluminosity point to two mid/late-M dwarfs of similar but unequal temperature; masses and radii are photometric estimates only. TESS Sector 51 (2022) independently shows all 18 primary and 18 secondary eclipses at the ZTF-predicted times, with the primary deeper (5.7σ). Gaia DR4 classifies the source as an eclipsing-type variable (ECL, p = 0.82) but gives no orbital period, and it is not in the Gaia DR4 eclipsing-binary table; it is in no variable-star catalogue searched (queried 2026-12-13)."
 claim_type: new discovery
 status: candidate
