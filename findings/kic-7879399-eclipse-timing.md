@@ -17,7 +17,7 @@ images:
 coords:
   ra_deg: 287.12464
   dec_deg: 43.60018
-identifiers: ["KIC 7879399", "TIC 158389967", "ROTSE1 J190830.01+433601.5"]
+identifiers: ["KIC 7879399", "TIC 158389967", "UCAC4 669-070319"]
 summary_rows:
   - {label: "Reference period", value: "0.392697 d"}
   - {label: "TESS sectors", value: "9"}
@@ -50,13 +50,13 @@ data:
 known_check:
   date: "2026-12-14"
   sources: ["Kepler Eclipsing Binary Catalog", "TESS EB Catalog", "VSX", "SIMBAD", "Gaia DR3", "Skydex"]
-  result: "Known variable. VSX and SIMBAD return ROTSE1 J190830.01+433601.5 within 5 arcsec. Gaia DR3 has three nearby sources. No claim of first reporting the variation."
+  result: "Known variable. SIMBAD places eclipsing binary UCAC4 669-070319 at the target. The local VSX query returned ROTSE1 J190830.01+433601.5, a red giant 4 arcsec away in SIMBAD. The Skydex VSX lookup returned no match. Gaia DR3 has three sources within 5 arcsec. No claim of first reporting the variation."
 reported_to: "not yet"
 ---
 
 ## Evidence
 
-The [Kepler catalog](https://keplerebs.villanova.edu/overview/?k=7879399) gives a period of 0.392697 days. Using 15 time windows from Kepler to predict later eclipses, we find that the primary and secondary minima in the TESS light curve both arrive progressively later. A whole-waveform fit to the second orbital harmonic gives delays of 16.3 and 35.6 minutes at the endpoints. Refitting both missions using raw flux changes those harmonic delays by at most 0.12 minute across the nine sectors.
+The [Kepler catalog](https://keplerebs.villanova.edu/overview/?k=7879399) gives a period of 0.392697 days. The system appears in a [2022 study of asymmetric binary light curves](https://doi.org/10.3847/1538-4365/ac770f). Using 15 time windows from Kepler to predict later eclipses, we find that the primary and secondary minima in the TESS light curve both arrive progressively later. A whole-waveform fit to the second orbital harmonic gives delays of 16.3 and 35.6 minutes at the endpoints. Refitting both missions using raw flux changes those harmonic delays by at most 0.12 minute across the nine sectors.
 
 The TESS observations alone show a smaller departure from constant period. The five sector means in 2021 and 2022 fall 2.7 to 2.9 minutes earlier than a line joining sectors 14 and 82. We chose that comparison after inspecting the data. All nine sector means increase in time order. Only one of 362,880 permutations of those whole sector means increases strictly. This post hoc order check does not account for target selection, a period error or correlated timing noise and gives no discovery significance. It is insensitive to a linear change in the reference clock for the adopted cycle count.
 
