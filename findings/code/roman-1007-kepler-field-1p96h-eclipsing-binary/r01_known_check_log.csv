@@ -1,0 +1,7 @@
+service,queried_utc,canary,status,n
+"Gaia DR3 gaia_source 5""",2026-12-15T12:58:22+00:00,ok (1 rows),no-match,0.0
+"Gaia DR4 gaia_source 5""",2026-12-15T12:58:47+00:00,ok (1 rows),no-match,0.0
+"SIMBAD 2 arcsec (roman_agent.known, canary theta1 Ori C)",2026-12-15T12:59:00+00:00,theta1 Ori C,no-match,
+"AAVSO VSX 5 arcsec (roman_agent.known, canary Betelgeuse)",2026-12-15T12:59:02+00:00,Betelgeuse,no-match,
+"Pan-STARRS1 DR2 mean 3""",2026-12-15T12:59:02+00:00,ok (1 rows),match,2.0
+"CatWISE2020 4""",2026-12-15T12:59:03+00:00,ok (1 rows),match,2.0
