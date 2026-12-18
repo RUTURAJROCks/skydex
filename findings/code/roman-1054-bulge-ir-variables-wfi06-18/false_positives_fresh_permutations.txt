@@ -1,0 +1,14 @@
+WFI06: groups [5, 5, 5, 5, 5, 2, 2, 2, 2, 2] exps 35 stars 13236 big 41 cut 0.465 (reproduces file pass list: True) real 13 (file pass 13)  fresh-100-perm FP mean 1.70 sd 2.19 max 8  P(FP>=3) 0.26
+WFI07: groups [5, 5, 5, 5, 5, 2, 2, 2, 2, 2] exps 35 stars 12478 big 80 cut 0.445 (reproduces file pass list: True) real 19 (file pass 19)  fresh-100-perm FP mean 1.39 sd 1.92 max 8  P(FP>=3) 0.22
+WFI08: groups [5, 5, 5, 5, 5, 2, 2, 2, 2, 2] exps 35 stars 19465 big 137 cut 0.340 (reproduces file pass list: True) real 23 (file pass 23)  fresh-100-perm FP mean 1.85 sd 2.71 max 13  P(FP>=3) 0.25
+WFI09: groups [5, 5, 5, 5, 5, 2, 2, 2, 2, 2] exps 35 stars 17917 big 75 cut 0.490 (reproduces file pass list: True) real 17 (file pass 17)  fresh-100-perm FP mean 1.94 sd 2.86 max 14  P(FP>=3) 0.25
+WFI10: groups [5, 5, 5, 5, 5, 2, 2, 2, 2, 2] exps 35 stars 16694 big 94 cut 0.455 (reproduces file pass list: True) real 9 (file pass 9)  fresh-100-perm FP mean 1.59 sd 1.65 max 7  P(FP>=3) 0.23
+WFI11: groups [5, 5, 5, 5, 5, 2, 2, 2, 2, 2] exps 35 stars 24139 big 120 cut 0.395 (reproduces file pass list: True) real 15 (file pass 15)  fresh-100-perm FP mean 1.20 sd 1.42 max 7  P(FP>=3) 0.16
+WFI12: groups [5, 5, 5, 5, 5, 2, 2, 2, 2, 2] exps 35 stars 22230 big 64 cut 0.375 (reproduces file pass list: True) real 17 (file pass 17)  fresh-100-perm FP mean 0.75 sd 0.94 max 5  P(FP>=3) 0.05
+WFI13: groups [5, 5, 5, 5, 5, 2, 2, 2, 2, 2] exps 35 stars 23892 big 199 cut 0.475 (reproduces file pass list: True) real 10 (file pass 10)  fresh-100-perm FP mean 0.78 sd 0.95 max 4  P(FP>=3) 0.06
+WFI14: groups [5, 5, 5, 5, 5, 2, 2, 2, 2, 2] exps 35 stars 23254 big 203 cut 0.450 (reproduces file pass list: True) real 6 (file pass 6)  fresh-100-perm FP mean 1.11 sd 1.00 max 4  P(FP>=3) 0.11
+WFI15: groups [5, 5, 5, 5, 5, 2, 2, 2, 2, 2] exps 35 stars 25137 big 120 cut 0.390 (reproduces file pass list: True) real 15 (file pass 15)  fresh-100-perm FP mean 1.19 sd 1.32 max 5  P(FP>=3) 0.17
+WFI16: groups [5, 5, 5, 5, 5, 2, 2, 2, 2, 2] exps 35 stars 22848 big 142 cut 0.410 (reproduces file pass list: True) real 19 (file pass 19)  fresh-100-perm FP mean 1.39 sd 1.75 max 12  P(FP>=3) 0.16
+WFI17: groups [5, 5, 5, 5, 5, 2, 2, 2, 2, 2] exps 35 stars 18791 big 98 cut 0.475 (reproduces file pass list: True) real 15 (file pass 15)  fresh-100-perm FP mean 1.87 sd 2.02 max 9  P(FP>=3) 0.24
+WFI18: groups [5, 5, 5, 5, 5, 2, 2, 2, 2, 2] exps 35 stars 14701 big 94 cut 0.455 (reproduces file pass list: True) real 15 (file pass 15)  fresh-100-perm FP mean 1.86 sd 2.36 max 9  P(FP>=3) 0.24
+total: 193 real vs 18.62 expected FP over WFI06-18

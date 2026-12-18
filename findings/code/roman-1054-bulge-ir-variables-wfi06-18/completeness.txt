@@ -1,0 +1,29 @@
+det catalog                         name typ     period  roman_star      eta pass_group_cut  short_ecl
+ 06   B/vsx Gaia DR3 4057283908927852672   E   1.486630        2135 0.346563          False      False
+ 06   B/vsx Gaia DR3 4057309030225625856   E   1.784070        9442 1.955562          False      False
+ 07   B/vsx Gaia DR3 4057259277328287360   S        NaN        2477 2.056141          False      False
+ 07   B/vsx          OGLE-BLG-ECL-105022  EC   0.373009        4498 0.318432           True       True
+ 07   B/vsx Gaia DR3 4057258895034553088 ROT   0.914710        3283 2.316691          False      False
+ 08   B/vsx          OGLE-BLG-ECL-109527   E   0.981050        3436 1.581336          False       True
+ 08   B/vsx Gaia DR3 4057265152823243136   E   0.499273       11642 1.913783          False       True
+ 08   B/vsx          OGLE-BLG-ECL-106499   E   0.527167        6471 0.216049           True       True
+ 08   B/vsx Gaia DR3 4057277105696436864   E   9.628600        4105 1.953716          False      False
+ 09   B/vsx Gaia DR3 4057267484972673536   E   0.305585        1993 0.220013           True       True
+ 10   B/vsx                    V4914 Sgr  M:        NaN         407 1.545170          False      False
+ 11   B/vsx          OGLE-BLG-ECL-099891   E   0.275293         221 0.266731           True       True
+ 11   B/vsx                 [MFK2012] 40 CWA  19.014000        2597 1.926388          False      False
+ 11   B/vsx Gaia DR3 4057475361382858112   S        NaN        1280 1.555383          False      False
+ 12   B/vsx          OGLE-BLG-ECL-101453   E   0.275444        2787 0.237548           True       True
+ 13   B/vsx Gaia DR3 4057480412268299776 YSO        NaN         936 1.899605          False      False
+ 14   B/vsx                    V4530 Sgr   M        NaN       10670 2.172930          False      False
+ 14   B/vsx                    V4527 Sgr  M:        NaN        2509 1.804768          False      False
+ 14   B/vsx                    V4521 Sgr   M        NaN        6523 2.161500          False      False
+ 15   B/vsx                 [MFK2012] 38   E   3.297200        3684 0.519365          False      False
+ 15   B/vsx                    V4929 Sgr   M        NaN         671 1.302788          False      False
+ 15   B/vsx                 [MFK2012] 21   E   1.112960          65 0.693357          False      False
+ 16   B/vsx                    V4459 Sgr   M        NaN       18906 1.483886          False      False
+ 17   B/vsx                    V4469 Sgr   M 640.000000          35 1.733771          False      False
+all: 5 of 24 recovered
+eclipsing, P < 1 d: 5 of 7 recovered
+other: 0 of 17 recovered
+by detector: {'06': {'sum': 0, 'size': 2}, '07': {'sum': 1, 'size': 3}, '08': {'sum': 1, 'size': 4}, '09': {'sum': True, 'size': 1}, '10': {'sum': False, 'size': 1}, '11': {'sum': 1, 'size': 3}, '12': {'sum': True, 'size': 1}, '13': {'sum': False, 'size': 1}, '14': {'sum': 0, 'size': 3}, '15': {'sum': 0, 'size': 3}, '16': {'sum': False, 'size': 1}, '17': {'sum': False, 'size': 1}}

@@ -1,0 +1,7 @@
+det,star,flag
+11,18387,noisy elevated background varying between stamps (difference image noisy around target)
+11,25417,diffuse background gradient/glow in lower part of stamp (band along bottom edge)
+13,31048,red + not on any visible source in either stamp (only a brighter star ~4 px away)
+15,27515,red + on blank sky; no clear source at position (brighter neighbour ~3 px above)
+16,16420,red + off source on the wing of a much brighter neighbour ~2-3 px right
+18,20464,red + not on any visible source in either stamp (flat empty field)
