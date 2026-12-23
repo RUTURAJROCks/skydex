@@ -1,0 +1,50 @@
+{
+ "monaci_70": {
+  "n": 70,
+  "fault": 0,
+  "other_offsets_mean": 0.0,
+  "other_offsets_max": 0
+ },
+ "dark_control_planned": {
+  "n": 38,
+  "fault": 1,
+  "other_offsets_mean": 0.0,
+  "other_offsets_max": 0
+ },
+ "dark_control_larger": {
+  "n": 74,
+  "fault": 2,
+  "other_offsets_mean": 0.0,
+  "other_offsets_max": 0
+ },
+ "dark_control_isolated": {
+  "n": 24,
+  "fault": 2,
+  "other_offsets_mean": 0.0,
+  "other_offsets_max": 0
+ },
+ "alfalfa_dropped_26": {
+  "n": 26,
+  "fault": 11,
+  "other_offsets_mean": 0.0,
+  "other_offsets_max": 0
+ },
+ "alfalfa_dropped_in_strip": {
+  "n": 13,
+  "fault": 11,
+  "other_offsets_mean": 0.0,
+  "other_offsets_max": 0
+ },
+ "dr1_not_in_dr2": {
+  "n": 1551,
+  "fault": 15,
+  "other_offsets_mean": 0.29,
+  "other_offsets_max": 2
+ },
+ "dr1_in_dr2": {
+  "n": 40190,
+  "fault": 5,
+  "other_offsets_mean": 9.35,
+  "other_offsets_max": 17
+ }
+}

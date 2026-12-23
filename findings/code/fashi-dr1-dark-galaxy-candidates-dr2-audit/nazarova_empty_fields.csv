@@ -1,0 +1,50 @@
+ID_FASHI,J2000,group,monaci,in_dr2
+20230063517,J015417.14+563255.4,possible counterpart,False,True
+20230039951,J020555.26+591949.3,possible counterpart,False,True
+20230057471,J021201.69$-$013046.9,rest,False,True
+20230063828,J022252.80+611110.9,rest,False,True
+20230064273,J025604.50+645400.1,rest,False,True
+20230027599,J030019.48+454346.2,rest,False,False
+20230063775,J033053.68+604716.3,possible counterpart,False,True
+20230036494,J040846.34+544620.5,possible counterpart,False,True
+20230037287,J042503.86+553415.8,rest,False,True
+20230001605,J044037.39$-$042821.0,wrong detection,False,False
+20230042234,J052509.04+325151.6,possible counterpart,False,True
+20230018960,J054031.82+392640.1,possible counterpart,False,True
+20230057481,J054501.95$-$005827.9,possible counterpart,False,True
+20230025624,J064727.72+435152.8,wrong detection,True,False
+20230025619,J070400.47+435135.8,wrong detection,True,False
+20230022177,J070403.17+412440.6,wrong detection,True,False
+20230001598,J072309.47$-$042850.3,rest,False,False
+20230011600,J080143.85+343249.5,wrong detection,True,False
+20230004050,J080438.81$-$013146.0,possible counterpart,False,True
+20230027144,J084333.16+452205.5,wrong detection,True,False
+20230010571,J085305.32+333538.3,galaxy group gas,False,True
+20230038509,J100333.66+571823.4,wrong detection,True,False
+20230034885,J103845.85+532105.8,galaxy group gas,False,True
+20230013075,J112033.04+355404.9,wrong detection,True,False
+20230004629,J112719.42$-$004348.5,wrong detection,False,False
+20230004501,J114336.68$-$005031.7,wrong detection,True,False
+20230024885,J120501.30+431412.0,galaxy group gas,False,True
+20230024157,J120701.78+424200.0,galaxy group gas,False,True
+20230024613,J120711.96+425855.5,galaxy group gas,False,True
+20230024488,J120712.66+425440.6,galaxy group gas,False,True
+20230024464,J120720.82+425340.0,galaxy group gas,False,True
+20230025334,J120732.46+433748.3,galaxy group gas,False,False
+20230025721,J120920.62+435708.4,galaxy group gas,False,True
+20230024837,J120929.91+431151.5,galaxy group gas,False,True
+20230028812,J121917.32+464415.4,galaxy group gas,False,False
+20230028556,J121950.82+463011.7,galaxy group gas,False,True
+20230028794,J121952.48+463755.2,galaxy group gas,False,False
+20230021838,J123104.78+410828.3,galaxy group gas,False,True
+20230002137,J123511.40$-$034730.7,galaxy group gas,False,True
+20230061084,J124137.33+325125.6,galaxy group gas,False,True
+20230008373,J124154.31+320735.2,galaxy group gas,False,False
+20230058573,J124323.00+324321.0,galaxy group gas,False,True
+20230022318,J125024.15+413110.4,galaxy group gas,False,True
+20230022402,J125115.39+413540.0,galaxy group gas,False,True
+20230030525,J125708.36+483817.8,wrong detection,True,False
+20230114123,J131107.40+363101.7,galaxy group gas,False,True
+20230057534,J131133.86+362958.8,galaxy group gas,False,True
+20230006251,J132247.22+301529.4,rest,False,True
+20230021490,J133145.82+405357.9,galaxy group gas,False,True

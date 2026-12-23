@@ -1,0 +1,204 @@
+{
+ "monaci": {
+  "k": 10,
+  "n": 68,
+  "f": 0.147,
+  "ci95": [
+   0.073,
+   0.254
+  ]
+ },
+ "monaci_eye_D": {
+  "k": 7,
+  "n": 55,
+  "f": 0.127,
+  "ci95": [
+   0.053,
+   0.245
+  ]
+ },
+ "monaci_isolated_eye_D": {
+  "k": 6,
+  "n": 52,
+  "f": 0.115,
+  "ci95": [
+   0.044,
+   0.234
+  ]
+ },
+ "other_eye_G": {
+  "k": 393,
+  "n": 397,
+  "f": 0.99,
+  "ci95": [
+   0.974,
+   0.997
+  ]
+ },
+ "other_eye_F": {
+  "k": 111,
+  "n": 130,
+  "f": 0.854,
+  "ci95": [
+   0.781,
+   0.91
+  ]
+ },
+ "other_eye_D": {
+  "k": 53,
+  "n": 74,
+  "f": 0.716,
+  "ci95": [
+   0.599,
+   0.815
+  ]
+ },
+ "other_eye_D_isolated": {
+  "k": 14,
+  "n": 24,
+  "f": 0.583,
+  "ci95": [
+   0.366,
+   0.779
+  ]
+ },
+ "other_eye_D_auto_dark_PRIMARY": {
+  "k": 26,
+  "n": 38,
+  "f": 0.684,
+  "ci95": [
+   0.513,
+   0.825
+  ]
+ },
+ "monaci_nazarova_wrong": {
+  "k": 0,
+  "n": 7,
+  "f": 0.0,
+  "ci95": [
+   0.0,
+   0.41
+  ]
+ },
+ "matched_other_eye_D_auto_dark_PRIMARY": {
+  "f": 0.632,
+  "ci95": [
+   0.348,
+   0.907
+  ],
+  "distinct": 22
+ },
+ "matched_other_eye_D": {
+  "f": 0.779,
+  "ci95": [
+   0.549,
+   0.936
+  ],
+  "distinct": 36
+ },
+ "matched_other_eye_D_isolated": {
+  "f": 0.647,
+  "ci95": [
+   0.363,
+   0.912
+  ],
+  "distinct": 17
+ },
+ "cleaned_after_the_fact_planned": {
+  "raw": {
+   "k": 22,
+   "n": 32,
+   "f": 0.688,
+   "ci95": [
+    0.5,
+    0.839
+   ]
+  },
+  "matched": {
+   "f": 0.647,
+   "ci95": [
+    0.358,
+    0.936
+   ],
+   "distinct": 20
+  }
+ },
+ "cleaned_after_the_fact_larger": {
+  "raw": {
+   "k": 48,
+   "n": 63,
+   "f": 0.762,
+   "ci95": [
+    0.638,
+    0.86
+   ]
+  },
+  "matched": {
+   "f": 0.789,
+   "ci95": [
+    0.569,
+    0.951
+   ],
+   "distinct": 32
+  }
+ },
+ "cleaned_after_the_fact_isolated": {
+  "raw": {
+   "k": 9,
+   "n": 15,
+   "f": 0.6,
+   "ci95": [
+    0.323,
+    0.837
+   ]
+  },
+  "matched": {
+   "f": 0.716,
+   "ci95": [
+    0.368,
+    0.966
+   ],
+   "distinct": 12
+  }
+ },
+ "fisher_monaci_D_vs_other_D": 1.1e-11,
+ "fisher_isolated": 4e-05,
+ "snr_below_15": {
+  "monaci": {
+   "k": 3,
+   "n": 44,
+   "f": 0.068,
+   "ci95": [
+    0.014,
+    0.187
+   ]
+  },
+  "other_eye_D": {
+   "k": 10,
+   "n": 16,
+   "f": 0.625,
+   "ci95": [
+    0.354,
+    0.848
+   ]
+  }
+ },
+ "median_snr": {
+  "monaci": 12.364999999999998,
+  "other_eye_D": 23.355
+ },
+ "eye_classes": {
+  "monaci": {
+   "D": 55,
+   "F": 13,
+   "G": 0,
+   "U": 0
+  },
+  "other": {
+   "D": 74,
+   "F": 130,
+   "G": 397,
+   "U": 6
+  }
+ }
+}
