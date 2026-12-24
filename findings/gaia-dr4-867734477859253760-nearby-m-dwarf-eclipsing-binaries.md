@@ -1,9 +1,9 @@
 ---
 id: gaia-dr4-867734477859253760-nearby-m-dwarf-eclipsing-binaries
-name: "Three nearby red-dwarf eclipsing binaries that Gaia DR4 flags without a period"
+name: "Three nearby red-dwarf eclipsing binaries that Gaia DR4 flags without an eclipse period"
 batch_count: 3
-short_description: "Three red-dwarf eclipsing binaries 58-87 pc away, with periods Gaia DR4 does not give"
-claim: "Candidate first periods for three nearby M-dwarf eclipsing binaries that Gaia DR4 classifies as eclipsing but gives no period for. (1) Gaia DR4 867734477859253760 (TIC 130160111, 58 pc): P = 5.65553 ± 0.00001 d, two near-equal eclipses of 0.34 mag; alternate eclipses arrive 3.6 ± 0.2 min early and late, which a single 2.83 d orbit cannot do, and an archival LAMOST spectrum is fitted better by two stars about 48 km/s apart than by one. (2) Gaia DR4 824595139142216192 (TIC 105488692, 65 pc): P = 0.7530662 ± 0.0000002 d, with unequal primary and secondary eclipses. (3) Gaia DR4 1156578862533833088 (TIC 460395532, 87 pc): eclipses 0.12 mag deep every 1.750886 d; the orbit is that or twice that, 3.50177 d. Periods come from ZTF, and TESS independently shows the eclipses of all three within about 4 minutes of the ZTF-only predictions."
+short_description: "Three red-dwarf eclipsing binaries 58-87 pc away, with eclipse periods Gaia DR4 does not give"
+claim: "Eclipse periods for three nearby M-dwarf eclipsing binaries that Gaia DR4 classifies as eclipsing but gives no eclipse period for. (1) Gaia DR4 867734477859253760 (TIC 130160111, 58 pc): P = 5.65553 ± 0.00001 d, two near-equal eclipses of 0.34 mag; alternate eclipses arrive 3.6 ± 0.2 min early and late, which a single 2.83 d orbit cannot do, and an archival LAMOST spectrum is fitted better by two stars about 48 km/s apart than by one. (2) Gaia DR4 824595139142216192 (TIC 105488692, 65 pc): P = 0.7530662 ± 0.0000002 d, with unequal primary and secondary eclipses; Gaia DR4 lists the same period as a rotation period. (3) Gaia DR4 1156578862533833088 (TIC 460395532, 87 pc): eclipses 0.12 mag deep every 1.750886 d, on a 3.50177 d orbit; Glusman et al. (2026) reported these eclipses first, under the neighbour TIC 460395530 and at 4.67 d. Periods come from ZTF, and TESS independently shows the eclipses of all three within about 4 minutes of the ZTF-only predictions."
 claim_type: new discovery
 status: candidate
 kind: eclipsing-binary
@@ -43,14 +43,14 @@ summary_rows:
     value: "824595139142216192 · G 16.5 · 65 pc · P = 0.7530662 ± 0.0000002 d"
     dim: "primary 0.40 ± 0.02 mag (ZTF r); secondary at half phase, 14 sd in TESS"
   - label: star 3
-    value: "1156578862533833088 · G 14.2 · 87 pc · P = 3.50177 or 1.750886 d"
-    dim: "0.12 ± 0.02 mag (ZTF r); the two periods cannot yet be told apart; wide companion 7.9 arcsec away"
+    value: "1156578862533833088 · G 14.2 · 87 pc · P = 3.50177 d"
+    dim: "0.12 ± 0.02 mag (ZTF r); one eclipse every 1.750886 d; wide companion 7.9 arcsec away"
   - label: TESS check
     value: "32, 29 and 6 eclipses timed one by one"
     dim: "star 1 at -0.3 and +3.3 min (alternating), star 2 at -0.7 ± 0.2, star 3 at -1.1 ± 0.3 min from the ZTF-only predictions"
   - label: known before
-    value: "Gaia DR4 class ECL (0.94, 0.75, 0.80), no period"
-    dim: "not listed as variable or eclipsing in any catalogue under known_check; SIMBAD was offline and is not checked"
+    value: "Gaia DR4 class ECL (0.94, 0.75, 0.80), no eclipse period"
+    dim: "star 2: same period in Gaia DR4 as a rotation period; star 3: eclipses in Glusman et al. (2026), under its neighbour; star 1: nothing found"
 viewer_data:
   export_pill: "Nearby M-dwarf eclipsing binary · P = 5.6555 d · 58 pc"
   plot:
@@ -331,9 +331,9 @@ data:
   usage_rules: "Public"
 
 known_check:
-  date: "2026-12-22"
-  sources: ["AAVSO VSX", "ZTF periodic variables (Chen+2020)", "ATLAS variables (Heinze+2018)", "ASAS-SN variables", "TESS EBs (Prsa+2022)", "Gaia DR3 eclipsing binaries", "Catalina (Drake+2014)", "TESS Ten Thousand (Kostov+2025, 2 tables)", "TESS periodic variables (Gao+2025)", "TESS short-period variables (Olmschenk+2024)", "TEQUILA (Ogunwale+2025)", "Gaia DR2 large-amplitude variables (Mowlavi+2021)", "ZTF classifications (Arevalo+2026)", "Gaia WD-MS binaries (Rebassa-Mansergas+2025; Nayak 2026)", "Gaia DR3 known-variable crossmatch (Gavras+2023)", "WISE variables (Petrosky+2021)", "Gaia EDR3 white dwarfs (Gentile Fusillo+2021)", "M&M TESS EBs (Oddo+2025, full table)", "TESS EB classification (Liu+2026, 20,196 systems, full table)", "TESS Objects of Interest", "Skydex findings"]
-  result: "No period or eclipsing classification found for any of the three beyond the Gaia DR4 class. Star 1 has LAMOST velocities in Zhang+2022, which does not call it eclipsing. Each VizieR table returned a known row by position. SIMBAD was offline on 2026-12-22 and was not checked."
+  date: "2026-12-23"
+  sources: ["SIMBAD", "Gaia DR4 rotation periods", "Rejected planet candidates (Glusman+2026)", "AAVSO VSX", "ZTF periodic variables (Chen+2020)", "ATLAS variables (Heinze+2018)", "ASAS-SN variables", "TESS EBs (Prsa+2022)", "Gaia DR3 eclipsing binaries", "Catalina (Drake+2014)", "TESS Ten Thousand (Kostov+2025, 2 tables)", "TESS periodic variables (Gao+2025)", "TESS short-period variables (Olmschenk+2024)", "TEQUILA (Ogunwale+2025)", "Gaia DR2 large-amplitude variables (Mowlavi+2021)", "ZTF classifications (Arevalo+2026)", "Gaia WD-MS binaries (Rebassa-Mansergas+2025; Nayak 2026)", "Gaia DR3 known-variable crossmatch (Gavras+2023)", "WISE variables (Petrosky+2021)", "Gaia EDR3 white dwarfs (Gentile Fusillo+2021)", "M&M TESS EBs (Oddo+2025, full table)", "TESS EB classification (Liu+2026, 20,196 systems, full table)", "TESS Objects of Interest", "Skydex findings"]
+  result: "Star 1: no period or eclipsing classification found beyond the Gaia DR4 class. Star 2: Gaia DR4 lists 0.7529 ± 0.0003 d as a rotation period, which is the eclipse period. It also lists a weak astrometric orbit for star 2 (2.9925 d, significance 1.5), which is not a multiple of the eclipse period and is probably noise. Star 3: Glusman+2026 list its eclipses at 4.67 d under its neighbour TIC 460395530. The first version missed both. Star 1 has LAMOST velocities in Zhang+2022, which does not call it eclipsing. Each VizieR table returned a known row by position. SIMBAD lists stars 1 and 2, neither as eclipsing, and not star 3."
 
 reported_to: "not yet"
 ---
@@ -343,9 +343,9 @@ reported_to: "not yet"
 - **Star 1 is a pair of similar stars on a 5.65553 d orbit.**
   - Eclipses come about every 2.8278 d, but alternate ones run early and late. Timed one by one in TESS, the two sets differ by 3.62 ± 0.19 min (32 eclipses). Each of four sectors shows it (3.3 to 3.8 min), and none of 20,000 random relabellings exceeds 2.8 min. ZTF r alone gives 6.2 ± 1.6 min. A single 2.83 d orbit cannot do this; a very slightly eccentric 5.66 d orbit does (e cos ω about 0.0007).
   - The two eclipses have the same depth in TESS (difference 0.0015 ± 0.0018 of the flux), and nothing is seen midway between them (-0.0002, 0.2 sd).
-  - A LAMOST medium-resolution spectrum from 2018-12-22 was taken at phase 0.58-0.59, when two 0.30-0.40 M☉ stars should differ by 50-59 km/s. It is fitted better by two stars than by one, at about 24 and 72 km/s. Three separate wavelength ranges give 24-28 and 72-80 km/s. The midpoint, about 48 ± 4 km/s, agrees with Gaia's average velocity, 46.7 ± 2.4 km/s.
+  - A LAMOST medium-resolution spectrum from 2018-12-22 was taken at phase 0.58-0.59, when two 0.30-0.40 M☉ stars should differ by 50-59 km/s. It is fitted better by two stars than by one, at about 24 and 72 km/s. Three separate wavelength ranges give 24-28 and 72-80 km/s. The midpoint, about 48 ± 4 km/s, agrees with Gaia's average velocity (46.7 ± 2.4 km/s in DR3, 44.2 ± 2.1 in DR4).
 - **Star 2 shows both eclipses.** The secondary falls midway between primaries and is the deepest dip at any other phase (14 sd in TESS). The star is 0.59 mag brighter than typical red dwarfs of its colour, as expected for a pair.
-- **Star 3 eclipses in the brighter star of a wide pair.** Its neighbour, 7.9 arcsec away, has nearly the same parallax and motion. ZTF separates the two: at the eclipse times the star dims by 0.115 ± 0.010 mag and the neighbour by -0.004 ± 0.008 mag.
+- **Star 3 eclipses in the brighter star of a wide pair.** Its neighbour, 7.9 arcsec away, has nearly the same parallax and motion. ZTF separates the two: at the eclipse times the star dims by 0.115 ± 0.010 mag and the neighbour by -0.004 ± 0.008 mag. The orbit is 3.50177 d, with two similar stars: Gaia's single-visit spectra settle this (see the follow-up on masses and sizes).
 - **TESS confirms the timing.** The predictions used ZTF alone. TESS times were shifted by 69 s to match ZTF's time scale.
 
 ## Measured
@@ -354,7 +354,7 @@ reported_to: "not yet"
 | Gaia DR4 | 867734477859253760 | 824595139142216192 | 1156578862533833088 |
 | RA, Dec (2016.0) | 117.252486, +24.772396 | 144.558727, +46.991013 | 227.083237, +5.280419 |
 | Mean eclipse spacing, ZTF only (d) | 2.827765 ± 0.000004 | 0.7530662 ± 0.0000002 | 1.750886 ± 0.000004 |
-| Adopted orbit (d) | 5.65553 ± 0.00001 | 0.7530662 | 3.50177 or 1.750886 |
+| Adopted orbit (d) | 5.65553 ± 0.00001 | 0.7530662 | 3.50177 |
 | Eclipse time (HJD) | 2458850.8812 ± 0.0002 (earlier-running set) | 2459265.4787 ± 0.0002 | 2459699.7353 ± 0.0015 |
 | Depth, ZTF r (mag) | 0.336 ± 0.005 | 0.40 ± 0.02 | 0.12 ± 0.02 |
 | Half-width (min) | 50 ± 1 | 19 ± 1 | 43 ± 3 |
@@ -366,26 +366,27 @@ Star 1's orbit and eclipse time come from ZTF r and TESS fitted together.
 ## Inferred
 - **Star 1:** two similar early-to-mid M dwarfs. This is the one most worth following up: bright, detached, and with a longer orbit than 80% of the 1,292 systems in the largest TESS red-dwarf catalogue checked (Oddo+2025).
 - **Star 2:** two mid M dwarfs of different surface brightness.
-- **Star 3:** either two similar stars that graze each other every 1.75 d, or one star with a faint companion of at least about 1.3 Jupiter radii (for a star of 0.42-0.45 solar radii). That is large for a planet or brown dwarf, so the first is somewhat more likely (judgment).
+- **Star 3:** two similar M dwarfs that graze each other every 1.75 d. A faint companion on a 1.75 d orbit, left open in the first version, does not fit the spectra.
 
 ## Confidence
-**Computed:** eclipse spacings, times, depths, star 1's 5.66 d orbit, the TESS comparisons and the two-star spectral fit. **Judgment:** the star types, reading star 1's spectrum as two stars, and the reading of star 3. No masses or radii are claimed.
+**Computed:** eclipse spacings, times, depths, star 1's 5.66 d orbit, the TESS comparisons and the two-star spectral fit. **Judgment:** the star types and reading star 1's LAMOST spectrum as two stars. Masses and sizes are in the follow-up.
 
 ## Left out
 - **Evidence against an equal pair in star 1.** It is only 0.03 mag brighter than typical red dwarfs of its colour, while two equal normal stars should be about 0.75 mag brighter. The stars may be faint for their colour, for example metal-poor, but this is not shown. In the spectrum the second set of lines is also weaker than expected: strength ratio 0.37 overall (0.32-0.71 by range), against 0.74-1.0 for simulated equal pairs.
 - **The spectrum does not prove two stars by itself.** A single star with lines broadened by about 45 km/s recovers about 75% of the improvement. Such a star would spin in under about 0.4 d, and TESS shows no such signal. Zhang+2022 gave this same spectrum low binary probabilities (medians 0.04-0.28). It is also noisy (signal-to-noise 11-14). Of 27 comparison red dwarfs, two gave a larger two-star signal and are probably binaries themselves; a third reached about half the target's. This test, and the early/late timing test, were made after the light-curve period was known.
 - **How reliable the period search is.** On 12 eclipsing binaries with known periods it gave 4 correct, 1 at half the period, 1 wrong, 3 with no clear eclipse, and 3 without enough data. TESS is what confirms the periods here. No shuffled-time control was run for the search, and the losses from its cuts were not measured.
-- **Star 3 rests on one TESS sector** with six eclipses. Alternate depths differ by 0.0023 ± 0.0029, which does not separate the two periods.
+- **Star 3 rests on one TESS sector** with six eclipses. Alternate depths differ by 0.0023 ± 0.0029, which does not separate the two possible periods; the spectra do.
 - TESS depths include light from other stars in the pixels and are not corrected. Some TESS points near sector edges are visibly disturbed (top right of the figure); they were kept.
 - **A fourth star, not claimed:** Gaia DR4 1331586474764850560 is catalogued as a 0.0524 d pulsator but is a red dwarf. It may be a binary at twice that period; the evidence is weak.
-- **Not checked:** SIMBAD (offline), Gaia DR4 epoch photometry, the Gaia DR4 rotation-period catalogue of arXiv:2612.02744, and where in the TESS pixels the dimming of stars 1 and 2 falls.
+- **Not checked:** where in the TESS pixels the dimming of stars 1 and 2 falls.
 
 ## Open questions
-- Velocities at several phases would settle star 1's masses and star 3's period and companion.
+- One good spectrum near a quarter of an orbit after eclipse would test the masses in the follow-up.
 - Why is star 1 not brighter than one star of its colour?
 
 ## Reproduce
 Run `measure.py`, `timing.py` and `context.py` (numpy, scipy, pandas); they need no network. `spectrum_two_stars.py` downloads the LAMOST spectra and also needs astropy.
 
 ## Corrections
+- 2026-12-23: two periods were not first. Star 3's eclipses were already in Glusman et al. (2026, AJ 171, 146), listed at 4.67 d under its neighbour. Star 2's period was already in Gaia DR4's rotation table, not marked as eclipses. Star 3's orbit is now 3.50177 d only, and SIMBAD has been checked.
 - 2026-12-22: first version.
