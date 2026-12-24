@@ -1,0 +1,13 @@
+survey,year,freq_ghz,flux_mjy,err_mjy,beam_arcsec,note
+NVSS,1995.0,1.4,0.498,0.63,45.0,forced; 0.5 to 1.2 mJy depending on method; error is the scatter at random positions; survey years 1993-1996
+FIRST,1998.79,1.4,-0.218,0.124,5.4,forced; add 0.25 mJy for CLEAN bias
+VLASS1,2019.31,3.0,2.31,0.14,2.5,fixed-beam fit
+RACS-low1,2019.3,0.888,3.592,0.309,18.0,forced
+RACS-mid1,2021.0,1.368,3.637,0.167,18.0,forced
+VLASS2,2021.89,3.0,1.96,0.12,2.5,fixed-beam fit
+RACS-high1,2022.0,1.656,2.722,0.161,18.0,forced
+RACS-low2,2022.24,0.888,4.407,0.162,18.0,forced
+RACS-low3,2024.0,0.944,3.044,0.173,18.0,forced
+VLASS3,2024.33,3.0,1.26,0.14,2.5,fixed-beam fit
+LoTSS DR3 peak,2022.6,0.144,0.41,0.07,6.0,observed April-November 2022
+LoTSS DR3 total,2022.6,0.144,1.06,0.25,6.0,observed April-November 2022
