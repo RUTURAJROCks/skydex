@@ -1,0 +1,13 @@
+NEOWISE quiet level: W1 13.057 (visit scatter 0.016)  W2 13.041 (0.028), 14 visits
+W2 brightest 11.858 at MJD 60067: brightening 1.18 mag; W1-W2 0.02 -> 0.72; last visit W2 11.954 at 60432
+Later ALeRCE detections (treated as subtraction effects): {('g', 1): 1, ('i', -1): 10} MJD 60865-61328
+Plateau 2021-05-12 to 07-15: g median 18.59 (n=27), r median 18.46 (n=20)
+g first 59346.5 mag 18.37; brightest 17.83; last 59486.2 mag 19.90; n=47
+r first 59354.4 mag 18.23; brightest 18.15; last 59463.3 mag 19.51; n=24
+spectral index 0.89-1.66 GHz (not simultaneous) 1.53 +- 0.25
+VLASS3.1 minus VLASS2.1: 7.9 sigma map noise only; 6.6 sigma with a 10% flux-scale error on each
+VLASS3.1 minus VLASS4.1: 5.0 sigma map noise only; 4.3 sigma with a 10% flux-scale error on each
+Gaia DR4 g: n=40 MJD 56922-58826 (all before the flare) median 19.567 robust scatter 0.136 median error 0.044 yearly medians {2014: 19.58, 2015: 19.53, 2016: 19.61, 2017: 19.52, 2018: 19.61, 2019: 19.58}
+Gaia DR4 bp: n=35 MJD 56922-58826 (all before the flare) median 17.321 robust scatter 0.080 median error 0.018 yearly medians {2014: 17.35, 2015: 17.33, 2016: 17.27, 2017: 17.28, 2018: 17.18, 2019: 17.34}
+Gaia DR4 rp: n=35 MJD 56922-58826 (all before the flare) median 15.906 robust scatter 0.026 median error 0.011 yearly medians {2014: 15.9, 2015: 15.92, 2016: 15.89, 2017: 15.89, 2018: 15.89, 2019: 15.9}
+IF the PHOTOMETRIC z=0.0406 (2MPZ) holds (179 Mpc): L_1.66GHz=1.9e+29 erg/s/Hz; W2 excess nuLnu=5.2e+42 erg/s
