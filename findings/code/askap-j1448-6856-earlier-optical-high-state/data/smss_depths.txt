@@ -1,0 +1,36 @@
+2014-04-13 14:35 g short n 91 zp scatter 0.06 5sig limit 18.52 target S/N 1.9 
+2014-04-13 14:35 r short n 140 zp scatter 0.06 5sig limit 18.46 target S/N 0.4 
+2014-04-13 14:36 i short n 171 zp scatter 0.07 5sig limit 18.48 target S/N 1.0 
+2014-04-16 14:55 g short n 67 zp scatter 0.05 5sig limit 18.67 target S/N 1.2 
+2014-04-16 14:56 r short n 108 zp scatter 0.06 5sig limit 18.44 target S/N 0.3 
+2014-04-16 14:56 i short n 131 zp scatter 0.07 5sig limit 18.63 target S/N 0.4 
+2015-06-27 10:18 i main n 132 zp scatter 0.03 5sig limit 18.97 target S/N -0.8 
+2015-06-27 10:22 i main n 64 zp scatter 0.02 5sig limit 19.16 target S/N -0.3 
+2017-03-11 17:06 g short n 91 zp scatter 0.05 5sig limit 18.55 target S/N -0.7 
+2017-03-11 17:07 r short n 140 zp scatter 0.06 5sig limit 18.39 target S/N 0.4 
+2017-03-11 17:07 i short n 171 zp scatter 0.06 5sig limit 18.53 target S/N -0.5 
+2018-04-30 14:22 g short n 89 zp scatter 0.09 5sig limit 17.92 target S/N 0.3 
+2018-04-30 14:23 r short n 140 zp scatter 0.12 5sig limit 17.74 target S/N 0.2 
+2018-04-30 14:23 i short n 172 zp scatter 0.07 5sig limit 18.07 target S/N -1.2 
+2018-07-18 08:50 g main n 92 zp scatter 0.02 5sig limit 20.31 target S/N 14.6 mag 19.15
+2018-07-18 08:52 r main n 140 zp scatter 0.03 5sig limit 20.05 target S/N 12.9 mag 19.01
+2018-07-18 08:58 i main n 172 zp scatter 0.03 5sig limit 19.52 target S/N 9.3 mag 18.85
+2018-07-18 09:10 g main n 91 zp scatter 0.03 5sig limit 20.39 target S/N 14.6 mag 19.22
+2018-07-18 09:13 r main n 140 zp scatter 0.02 5sig limit 20.00 target S/N 11.8 mag 19.06
+2018-07-18 09:19 i main n 173 zp scatter 0.03 5sig limit 19.46 target S/N 11.6 mag 18.54
+2018-08-04 09:21 g main n 73 zp scatter 0.01 5sig limit 19.91 target S/N 1.0 
+2018-08-04 09:23 r main n 112 zp scatter 0.03 5sig limit 19.54 target S/N 0.7 
+2018-08-15 08:43 i main n 172 zp scatter 0.03 5sig limit 20.13 target S/N -0.7 
+2019-04-16 12:37 i main n 173 zp scatter 0.03 5sig limit 19.77 target S/N 0.2 
+2019-04-16 12:49 i main n 172 zp scatter 0.03 5sig limit 19.64 target S/N -1.1 
+2019-08-16 10:28 i main n 171 zp scatter 0.03 5sig limit 19.06 target S/N 0.6 
+2020-01-16 17:16 i main n 172 zp scatter 0.03 5sig limit 18.85 target S/N -0.4 
+2020-05-15 09:53 g main n 66 zp scatter 0.02 5sig limit 19.73 target S/N 0.3 
+2020-05-15 09:55 r main n 106 zp scatter 0.03 5sig limit 19.42 target S/N 0.1 
+2021-03-30 16:29 g short n 69 zp scatter 0.07 5sig limit 17.77 target S/N 1.2 
+2021-03-30 16:29 r short n 100 zp scatter 0.07 5sig limit 17.71 target S/N -0.6 
+2021-03-30 16:30 i short n 122 zp scatter 0.07 5sig limit 17.77 target S/N -0.0 
+2021-04-25 14:16 g short n 39 zp scatter 0.07 5sig limit 17.97 target S/N 0.5 
+2021-04-25 14:16 r short n 72 zp scatter 0.12 5sig limit 17.96 target S/N -1.7 
+2021-04-25 14:17 i short n 84 zp scatter 0.07 5sig limit 18.01 target S/N 0.7 
+2021-08-16 08:37 i main n 117 zp scatter 0.03 5sig limit 18.90 target S/N 0.8 
